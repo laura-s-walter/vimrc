@@ -1,0 +1,8 @@
+# vimrc (laura-s-walter) local ignores
+lazy-lock.json
+.DS_Store
+.idea/
+.env.local
+tmp/
+*.bak
+*.swo
